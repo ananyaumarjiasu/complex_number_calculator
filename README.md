@@ -6,7 +6,7 @@ Java OOP micro-project: Complex Number Calculator using objects as parameters, m
 ## Student
 | Name | USN | GitHub username |
 |---|---|---|
-| | | |
+|Ananya S Umarji |2BL25CS016 |ananyaumarjiasu |
 
 ## Problem statement
 Add, subtract, multiply and divide complex numbers by passing objects to methods and returning new objects.
