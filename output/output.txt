@@ -1,0 +1,8 @@
+a = 4.0 + 2.0i
+b = 1.0 - 1.0i
+a + b = 5.0 + 1.0i
+a + 5 = 9.0 + 2.0i
+a - b = 3.0 + 3.0i
+a * b = 6.0 - 2.0i
+a / b = 1.0 + 3.0i
+Error: Cannot divide by zero
